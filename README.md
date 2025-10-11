@@ -216,5 +216,7 @@ For issues and questions:
 
 ---
 
+Developer: [@Manokil](https://t.me/Rust0x_726)
+
 **Note**: This project is not officially affiliated with Four.meme. Use at your own risk.
 
